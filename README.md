@@ -1,5 +1,7 @@
 # Pulse 谱面工坊
 
+**适配Malody的Slide模式；编辑器皮肤采用Rhythm Master新版皮肤。**
+
 从 Releases 下载 Windows x64 压缩包，解压后双击**Pulse 谱面工坊.exe** 即可使用 Windows 64 位桌面版。编辑器、皮肤、《Sthenno》示例和曲目索引都已内嵌。复制到另一台电脑时只需带走这个 EXE 和你自己的谱面。运行环境为 .NET Framework 4.6.2 或更高版本和 Microsoft Edge WebView2 Runtime，程序会在 `%LOCALAPPDATA%\PulseChartStudio` 初始化 WebView2 组件和缓存。程序没有安装服务或变更文件关联。
 
 从源码构建后也可以用新版 Chrome 或 Edge 打开 **Pulse 谱面工坊.html**。两个版本都能离线使用，开场定位在 00:33.960，按 Home 回到开头。
